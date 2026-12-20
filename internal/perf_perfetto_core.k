@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_perfetto_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace perf_perfetto;
 
 import std;
-import .internal.core;
+import .internal.perf_perfetto_core;
 
 struct PerfettoPacket {
     ok:           bool = false,
@@ -17,7 +17,7 @@ fn perfetto_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn convert_trace(track_uuid: i64, timestamps: const i64[:]) -> PerfettoPacket {
-    if !core::track_ok(track_uuid) || timestamps.len == 0 {
+    if !perf_perfetto_core::track_ok(track_uuid) || timestamps.len == 0 {
         return PerfettoPacket { ok: false, rc: 1, .. };
     }
     for i in 0..timestamps.len {
