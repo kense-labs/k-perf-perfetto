@@ -1,0 +1,8 @@
+{
+  "scope": "Perfetto 轨迹包交换转换器，校验轨道 UUID 非零、包时间戳严格单调不减与负载字节上限。",
+  "domain": "轨道 UUID、时间戳单调性与包字节数共 32 组轨迹转换校验。",
+  "mutant": [
+    "        if i > 0 && timestamps[i] < timestamps[i - 1] {",
+    "        if false {"
+  ]
+}
