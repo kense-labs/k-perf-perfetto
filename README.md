@@ -1,6 +1,6 @@
 # k-perf-perfetto
 
-K1186 · 性能轨迹交换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1186 · 性能轨迹交换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Perfetto 轨迹包交换转换器，校验轨道 UUID 非零、包时间戳严格单调不减与负载字节上限。
 
@@ -11,7 +11,7 @@ Perfetto 轨迹包交换转换器，校验轨道 UUID 非零、包时间戳严�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_perfetto;`：
 
 ```sh
-k add kense-labs/k-perf-perfetto --version "^0.1.0"
+k add kense-labs/k-perf-perfetto --version "^0.1.1"
 k lock
 k audit
 ```
