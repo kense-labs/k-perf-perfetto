@@ -10,13 +10,13 @@ struct PerfettoPacket {
     span_ns:      i64  = 0,
 }
 
-fn perfetto_diagnostic(rc: i64) -> const u8[:] {
+inline fn perfetto_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid track UUID or empty packet stream"; }
     return "non-monotonic Perfetto packet timestamps";
 }
 
-fn convert_trace(track_uuid: i64, timestamps: const i64[:]) -> PerfettoPacket {
+inline fn convert_trace(track_uuid: i64, timestamps: const i64[:]) -> PerfettoPacket {
     if !perf_perfetto_core::track_ok(track_uuid) || timestamps.len == 0 {
         return PerfettoPacket { ok: false, rc: 1, .. };
     }
